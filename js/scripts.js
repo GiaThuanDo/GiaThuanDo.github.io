@@ -93,7 +93,7 @@ const SITE = {
     { heading: "Personal Projects",
       items: [
         { event: "Power BI Project", title: "Financial Analysis Dashboard", note: "Using Power BI to visualize data", links: [{ label: "Project Site", url: "https://giathuando.github.io/financial-analysis-dashboard/#overview" }] },
-        { event: "Financial Data Analytic Project", title: "US Equity Fund Screening", note: "Project Presentation MADE WITH AI", links: [{ label: "Project Site", url: "https://giathuando.github.io/us-equity-mandate/" }] },
+        { event: "Financial Data Analytic Project", title: "US Equity Fund Screening", note: "Project Presentation", links: [{ label: "Project Site", url: "https://giathuando.github.io/us-equity-mandate/" }] },
         { event: "Python Project", title: "World Energy Transition Analysis", note: "Data Analysis Project using Python", award: "", links: [ { label: "Analysis Site", url: "https://giathuando.github.io/energy-transition-analysis/" }, { label: "Presentation Site", url: "https://giathuando.github.io/energy-analysis/#title" } ] },
         { event: "Multi-Agents Project", title: "Slip Guard: a RevOps copilot with human approval", note: "Building simple MultiAgent", links: [{ label: "Project Site", url: "https://www.kaggle.com/code/giathuan/multiagent-project" }] }
       ] },
