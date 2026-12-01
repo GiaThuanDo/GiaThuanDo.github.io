@@ -105,7 +105,7 @@ const SITE = {
       ] }
   ],
   clubs: [
-    "**Hobby & Interests:** 3D design, collecting antiques, learning languages, experimenting with AI", 
+    "**Hobby & Interests:** 3D design, collect antiques, learn languages, experiment with AI", 
   ],
   titles: { edu: "Education", exp: "Experience", skills: "Skills", cert: "Certifications", award: "Awards", pub: "Publications", port: "Portfolio", act: "Activities" },
   navLabels: { edu: "Education", exp: "Experience", skills: "Skills", cert: "Certifications", award: "Awards", pub: "Publications", port: "Portfolio", act: "Activities" }
