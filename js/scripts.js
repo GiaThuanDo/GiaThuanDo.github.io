@@ -95,6 +95,8 @@ const SITE = {
         { event: "Power BI Project", title: "Financial Analysis Dashboard", note: "Using Power BI to visualize data", links: [{ label: "Project Site", url: "https://giathuando.github.io/financial-analysis-dashboard/#overview" }] },
         { event: "Financial Data Analytic Project", title: "US Equity Fund Screening", note: "Project Presentation", links: [{ label: "Project Site", url: "https://giathuando.github.io/us-equity-mandate/" }] },
         { event: "Python Project", title: "World Energy Transition Analysis", note: "Data Analysis Project using Python", award: "", links: [ { label: "Analysis Site", url: "https://giathuando.github.io/energy-transition-analysis/" }, { label: "Presentation Site", url: "https://giathuando.github.io/energy-analysis/#title" } ] },
+        { event: "AI Marketing Project", title: "Dear Me", note: "Ministry of Digital Affairs - Finalist Project", links: [{ label: "Presentation Site", url: "https://giathuando.github.io/dear-me/#signal" }] },
+        { event: "Hacker Introduction Project", title: "Welcome to DGT World", note: "Experiment with advanced UI effect transition", links: [{ label: "Project Site", url: "hhttps://giathuando.github.io/hacker-intro/" }] },
         { event: "Multi-Agents Project", title: "Slip Guard: a RevOps copilot with human approval", note: "Building simple MultiAgent", links: [{ label: "Project Site", url: "https://www.kaggle.com/code/giathuan/multiagent-project" }] }
       ] },
     { heading: "Course Projects",
