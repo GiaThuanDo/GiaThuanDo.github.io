@@ -99,11 +99,11 @@ const SITE = {
       ] },
     { heading: "Course Projects",
       items: [
-        { event: "2025 Software Engineering", title: "InquAIry", note: "", award: "", links: [ { label: "Project Site", url: "https://inquairy.github.io/" }, { label: "Course Report", url: "https://drive.google.com/file/d/1bs-NMOpDBO3KZ7iBUrAFOAE6JCavFvb5/view?usp=drive_link" } ] }
+        { event: "2025 Software Engineering", title: "InquAIry", note: "", award: "", links: [ { label: "Project Site", url: "https://inquairy.github.io/" }, { label: "Presentation Site", url: "https://giathuando.github.io/Inquairy/#hook" }, { label: "Course Report", url: "https://drive.google.com/file/d/1bs-NMOpDBO3KZ7iBUrAFOAE6JCavFvb5/view?usp=drive_link" } ] }
       ] }
   ],
   clubs: [
-    "**Hobby & Interests:** 3D design, collecting antiques, learning languages", 
+    "**Hobby & Interests:** 3D design, collecting antiques, learning languages, experimenting with AI", 
   ],
   titles: { edu: "Education", exp: "Experience", skills: "Skills", cert: "Certifications", award: "Awards", pub: "Publications", port: "Portfolio", act: "Activities" },
   navLabels: { edu: "Education", exp: "Experience", skills: "Skills", cert: "Certifications", award: "Awards", pub: "Publications", port: "Portfolio", act: "Activities" }
